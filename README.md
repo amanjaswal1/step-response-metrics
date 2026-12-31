@@ -2,7 +2,7 @@
 
 Reads rise time, overshoot, settling time and error from a **noisy** step response, and shows how much the noise and the smoothing distort those numbers. MATLAB only, no toolboxes.
 
-![Reading](figures/fig1_reading.png?v=3)
+![Reading](figures/fig1_reading.png)
 
 ## Terms
 
@@ -33,7 +33,7 @@ $$
 - **About a fifth of the rise time works well here:** 10 ms, with a rise time of 54.6 ms.
 - **Settling needs a noise-aware band.** Among 15,000 noisy samples, some leave a narrow band by chance. The code widens the band when needed. With the 10 ms average it reads 272 ± 5 ms (exact: 269 ms).
 
-![Smoothing](figures/fig2_smoothing.png?v=3)
+![Smoothing](figures/fig2_smoothing.png)
 
 ## Run it
 
