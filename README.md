@@ -2,7 +2,7 @@
 
 Reads rise time, overshoot, settling time and error from a **noisy** step response, and shows how much the noise and the smoothing distort those numbers. MATLAB only, no toolboxes.
 
-![Reading](figures/fig1_reading.png)
+![Reading](figures/fig1_reading.png?v=2)
 
 ## Terms
 
